@@ -57,5 +57,4 @@
 
 ## Prototype
 ###
-* See Prototype Page
-     -Link
+* [See Prototype](https://github.com/B-Patt/CS690FinalProject/wiki/Prototype)
