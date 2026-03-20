@@ -8,27 +8,27 @@
 ## Use Cases and Functional Requirements
 ### 
 * UC1: Create/Load a Packing List
-     - FR1: Create a new packing list by entering new name (High Link)
-     - FR2: Do not allow duplicates (High Link)
-     - FR3: Open Existing List (High Link)
+     - [FR1: Create a new packing list by entering new name](https://github.com/B-Patt/CS690FinalProject/issues/1)
+     - [FR2: Do not allow duplicates](https://github.com/B-Patt/CS690FinalProject/issues/2)
+     - [FR3: Open Existing List](https://github.com/B-Patt/CS690FinalProject/issues/3)
 ### 
 * UC2: Update Packing List Items
-     - FR1: Add items to packing list (name and number of items (default 1)) (High Link)
-     - FR2: Remove items from packing list (High Link)
-     - FR3: Update Number of Items (High Link)
+     - [FR1: Add items to packing list (name and number of items (default 1))](https://github.com/B-Patt/CS690FinalProject/issues/4)
+     - [FR2: Remove items from packing list](https://github.com/B-Patt/CS690FinalProject/issues/5)
+     - [FR3: Update Number of Items](https://github.com/B-Patt/CS690FinalProject/issues/6)
 ### 
 * UC3: Manage Packing List
-     - FR1: Save List (Medium Link)
-     - FR2: Delete List (Low Link)
-     - FR3: View List (Medium Link)
+     - [FR1: Save List](https://github.com/B-Patt/CS690FinalProject/issues/9)
+     - [FR2: Delete List](https://github.com/B-Patt/CS690FinalProject/issues/11)
+     - [FR3: View List](https://github.com/B-Patt/CS690FinalProject/issues/10)
 ### 
 * UC4: Track Items Packed
-     - FR1: Mark packed items (High Link)
-     - FR2: Be able to visualize packed and unpacked items (High Link)
+     - [FR1: Mark packed items](https://github.com/B-Patt/CS690FinalProject/issues/7)
+     - [FR2: Be able to visualize packed and unpacked items](https://github.com/B-Patt/CS690FinalProject/issues/8)
 ### 
 * UC5: Reuse List
-     - FR1: Clear packed/unpacked items (Low Link)
-     - FR2: Clear the Total Number of Items to default (Low Link)
+     - [FR1: Clear packed/unpacked items](https://github.com/B-Patt/CS690FinalProject/issues/12)
+     - [FR2: Clear the Total Number of Items to default](https://github.com/B-Patt/CS690FinalProject/issues/13)
 
 ## Prioritization
 ### 
