@@ -1,9 +1,25 @@
 # Welcome to the CS690FinalProject wiki!
+***
 
+# Scenario: A Day in the Life of Nathan
+### Morning
+Nathan wakes up excited—his weekend getaway is just two days away! He starts mentally going over what he needs to pack. “Clothes, toiletries… wait, do I need to bring a charger?” He frowns, realizinghe’sforgotten things on past trips.
+### Late Morning
+At work, Nathan talks to a colleague about his upcoming trip.“I always forget something important,” he admits. “Last time, I left my headphones at home and had to buy new ones at the airport.” His colleague suggests making a checklist.
+### Lunch
+Over lunch, Nathan checks the weather forecast for his destination. He sees that it might rain. “I should bring a rain jacket,” he notes, but without a list, he worrieshe’llforget when he starts packing.
+### Afternoon
+While browsing travel blogs, Nathan finds recommendations for hiking gear. He wonders if he should bring his hiking boots butisn’tsure ifthey’llfit in his suitcase. “I need to plan my packing better,” he thinks.
+### Evening
+As Nathan starts pulling items together for his trip, he wishes he had a better system for keeping track of what he needs to bring. “If I had a tool to create packing lists, check off items as I pack, and reuse lists for future trips, traveling would be so much easier,” he resolves.
+
+***
 
 ## Business Requirements
 ### 
 * BR1: Create a software system shall provide user with a reusable packing‑list tool that allows user to create, track, and update lists of items for upcoming trips. The tool must clearly indicate which items have been packed and which have not been packed. It must allow users to save and reuse packing lists for future travel.
+
+***
 
 ## Use Cases and Functional Requirements
 ### 
@@ -30,6 +46,8 @@
      - [FR1: Clear packed/unpacked items](https://github.com/B-Patt/CS690FinalProject/issues/12)
      - [FR2: Clear the Total Number of Items to default](https://github.com/B-Patt/CS690FinalProject/issues/13)
 
+***
+
 ## Prioritization
 ### 
 * High Priority
@@ -41,6 +59,8 @@
 * Low Priority
      - Features support reuse and cleanup but are not essential for initial system.
 
+***
+
 ## Non-Functional Requirements
 ### 
 * NFR1: Installability 
@@ -49,11 +69,15 @@
 * NFR2: Usability
      - Software navigability by a user with little to no training.
 
+***
+
 ## Constraints
 ### 
  - C1: The UI will be console-based.
 ### 
  - C2: You must use dotnet latest version (10 currently)
+
+***
 
 ## Prototype
 ###
