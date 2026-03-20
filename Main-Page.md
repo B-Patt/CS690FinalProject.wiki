@@ -1,10 +1,10 @@
 Welcome to the CS690FinalProject wiki!
 
 
-###Business Requirements
+### Business Requirements
 *BR1: Create a software system shall provide user with a reusable packing‑list tool that allows user to create, track, and update lists of items for upcoming trips. The tool must clearly indicate which items have been packed and which have not been packed. It must allow users to save and reuse packing lists for future travel.
 
-###Use Cases and Functional Requirements
+### Use Cases and Functional Requirements
 *UC1: Create/Load a Packing List
      *FR1: Create a new packing list by entering new name (High Link)
      *FR2: Do not allow duplicates (High Link)
@@ -24,7 +24,7 @@ Welcome to the CS690FinalProject wiki!
      *FR1: Clear packed/unpacked items (Low Link)
      *FR2: Clear the Total Number of Items to default (Low Link)
 
-###Prioritization
+### Prioritization
 *High Priority
      *Essential for system to function.
 *Medium Priority
@@ -32,15 +32,15 @@ Welcome to the CS690FinalProject wiki!
 *Low Priority
      *Features support reuse and cleanup but are not essential for initial system.
 
-###Non-Functional Requirements
+### Non-Functional Requirements
 *NFR1: Installability 
      *Easily installed by a nontrained user.
 *NFR2: Usability
      *Software navigability by an untrained user with little to no training.
 
-###Constraints
+### Constraints
 *C1: The UI will be console-based.
 *C2: You must use dotnet latest version (10 currently)
 
-###Prototype
+### Prototype
 *Link
