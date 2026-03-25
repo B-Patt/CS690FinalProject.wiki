@@ -82,3 +82,19 @@ As Nathan starts pulling items together for his trip, he wishes he had a better 
 ## Prototype
 ###
 * [See Prototype](https://github.com/B-Patt/CS690FinalProject/wiki/Prototype)
+
+***
+## Activity Design
+* [See Activity Diagram](https://github.com/B-Patt/CS690FinalProject/wiki/Activity-Diagram)
+
+***
+## Domain Model
+* [See Domain Model](https://github.com/B-Patt/CS690FinalProject/wiki/Domain-Model)
+
+***
+## Architecture Design
+* [See Architecture](https://github.com/B-Patt/CS690FinalProject/wiki/Architecture-Design)
+
+***
+## User Interface 
+* [See UI](https://github.com/B-Patt/CS690FinalProject/wiki/UI-Design)
