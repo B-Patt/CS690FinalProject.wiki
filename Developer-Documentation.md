@@ -1,1 +1,1 @@
-Coming Soon!
+A console based, dotnet project.
