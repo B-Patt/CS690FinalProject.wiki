@@ -1,4 +1,4 @@
-### This document is to show how to run and use a running application.
+![alt](url)### This document is to show how to run and use a running application.
 
 ***
 
@@ -34,20 +34,62 @@
 
 ***
 
-# Packing List Item Menu
+# Item Menu
 1. Add Item
+* Enter Item Name 
+* Enter
+* Enter Quantity of Item
+* Enter
+<img width="122" height="27" alt="image" src="https://github.com/user-attachments/assets/cabf1424-c037-4bcd-b9a0-a4437698b5da" />
+<img width="212" height="60" alt="image" src="https://github.com/user-attachments/assets/a7d873de-b95b-46b5-9770-7f813767c338" />
+
 2. Edit Item Quanity
-3. Packed Status
-4. Back (To Main Menu)
-5. Save and Exit Program
+*Select item
+<img width="292" height="160" alt="image" src="https://github.com/user-attachments/assets/babc202f-c6cf-43a3-9a6f-0b53bbbc7d86" />
+
+* Enter new quantity
+<img width="226" height="38" alt="image" src="https://github.com/user-attachments/assets/f0f6610e-7ca1-4d5f-9311-5d9fa096ab7c" />
+
+3. Remove Item
+* Select item to remove
+<img width="244" height="179" alt="image" src="https://github.com/user-attachments/assets/0bc26de4-cc69-4d53-b34a-20e187bc3d7f" />
+
+* Back - See Packing List Menu
+4. Packed Status
+* Select an item to change between packed or not packed
+<img width="361" height="157" alt="image" src="https://github.com/user-attachments/assets/a855c664-09a6-4ea5-aad7-20cff3718b9d" />
+
+* Returns back to Packing List Menu showing an updated item list
+
+ <img width="261" height="308" alt="image" src="https://github.com/user-attachments/assets/266cd384-5477-46f4-98ac-7f53feff1644" />
+
+ <img width="282" height="308" alt="image" src="https://github.com/user-attachments/assets/cc3adacd-a522-4050-a6a8-6fac4e141f87" />
+
+5. Back 
+* Saves and goes back to Main Menu
+
+6. Save and Exit Program
+* Saves current list and closes program
 
 ***
 
-# Packing List File Menu
-1. Load (View) List - [Opens Pack List Item Menu](https://private-user-images.githubusercontent.com/216088622/574995059-52633d32-8400-45d7-8baa-98c51ec6b88b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU2MDc4MzcsIm5iZiI6MTc3NTYwNzUzNywicGF0aCI6Ii8yMTYwODg2MjIvNTc0OTk1MDU5LTUyNjMzZDMyLTg0MDAtNDVkNy04YmFhLTk4YzUxZWM2Yjg4Yi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNDA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDQwOFQwMDE4NTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jYTZhYzdmOWRmMjY3Y2YwMWU3MzQwOTI0OWYwNmFmYzgzMDVmZGY2MTg0MjBhOTNiY2U0YWUwYWQ3Njg1NTA3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.tBYF_o_mOg36jyzzw74UEy5gJ3RlTXOW_4c5JDHqeeE)
-2. Edit Item Quanity
-3. Rename List
-4. Back (To Main Menu)
+#  File Menu
+1. Load (View) List - See Packing List Item List
+
+2. Rename List
+* Enter a new list name press enter
+<img width="309" height="29" alt="image" src="https://github.com/user-attachments/assets/c4fe1c54-6c22-483c-876b-d36fcd1c8db5" />
+* Returns back to File Menu
+
+3. Delete List
+*Select Yes or no press enter to delete current list
+<img width="143" height="103" alt="image" src="https://github.com/user-attachments/assets/751785d5-3963-45f5-a7a8-8f36dfa47597" />
+
+
+4. Back 
+* Saves and goes back to Main Menu
+
 5. Save and Exit Program
+* Saves current list and closes program
 
 ***
