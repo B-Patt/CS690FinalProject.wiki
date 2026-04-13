@@ -8,7 +8,7 @@
 ***
 # 2. Downloading Application
 ### 
-* Go to the latest release: https://github.com/B-Patt/CS690FinalProject/releases
+* Go to the latest release: https://github.com/B-Patt/CS690FinalProject/releases/tag/v2.0.0
 * Download ZIP file named: PackingListApp-v2.0.0.zip
 * Extract the ZIP file to a folder on your computer.
 
