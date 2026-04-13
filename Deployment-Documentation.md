@@ -13,10 +13,15 @@
 * Extract the ZIP file to a folder on your computer.
 
 ***
-# 3. Running Application
+# 3a. Running Application
 ### 
 * Navigate to the extracted folder: cd \PackingListApp-v2.0.0\PackingListApp-v2.0.0\PackingListApp
 * Run the app inside PackingListApp: dotnet run
+
+# 3b. Running Application Testing
+* Navigate to the extracted folder: cd \PackingListApp-v2.0.0\PackingListApp-v2.0.0\PackingListApp.Tests
+* Run the app inside PackingListApp.Test: dotnet test
+  * Results: Test summary: total: 27, failed: 0, succeeded: 27
 
 ***
 # 4. Where is the data stored?
