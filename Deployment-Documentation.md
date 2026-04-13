@@ -28,8 +28,8 @@
 
 
 ***
-## Prior v1.0.0 Deployment procedures
-###
+## Prior Version Deployment procedures
+### v1.0.0
 * https://github.com/B-Patt/CS690FinalProject/releases/tag/v1.0.0
 * Download the executable called `PackingListApp.zip`
 * Unzip it in your local drive
