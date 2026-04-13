@@ -14,7 +14,7 @@
 # 3. Running Application
 ### 
 * Navigate to the saved folder and open App folder: cd PackingList
-* Run the app: dotnet run
+* Run the app: dotnet PackingListApp.dll
 
 ***
 # 4. Where is the data stored?
