@@ -36,7 +36,7 @@ As Nathan starts pulling items together for his trip, he wishes he had a better 
 * UC3: Manage Packing List
      - [FR1: Save List](https://github.com/B-Patt/CS690FinalProject/issues/9)
      - [FR2: Delete List](https://github.com/B-Patt/CS690FinalProject/issues/11)
-     - [FR3: View List](https://github.com/B-Patt/CS690FinalProject/issues/10)
+     - [FR3: View List/Rename](https://github.com/B-Patt/CS690FinalProject/issues/10)
 ### 
 * UC4: Track Items Packed
      - [FR1: Mark packed items](https://github.com/B-Patt/CS690FinalProject/issues/7)
