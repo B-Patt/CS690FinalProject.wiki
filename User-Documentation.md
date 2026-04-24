@@ -3,13 +3,13 @@ This document is to show how to run and use a running application.
 ***
 
 # Run the application
-### You can follow the steps in the [deployment document](https://github.com/B-Patt/CS690FinalProject/wiki/Deployment-Documentation) to run it in your local.
+### You can follow the steps in the [deployment documents](https://github.com/B-Patt/CS690FinalProject/wiki/Deployment-Documentation) to run it in your local.
 
 ***
+<img width="1421" height="185" alt="image" src="https://github.com/user-attachments/assets/1309205d-12dc-46a0-80ff-7d0d3a74c0dc" />
 
 # Main Menu Options
-
-<img width="261" height="91" alt="image" src="https://github.com/user-attachments/assets/eddab2fc-4a5b-4a86-baa9-1fd8a9409529" />
+<img width="338" height="230" alt="image" src="https://github.com/user-attachments/assets/68faf337-0ef3-4506-8fd6-f1811a8bbe90" />
 
 ### 1. Create New Packing List
 * Enter a name for the new list
@@ -34,6 +34,8 @@ This document is to show how to run and use a running application.
 ***
 
 # Item Menu
+<img width="329" height="78" alt="image" src="https://github.com/user-attachments/assets/9f45dac9-9d13-4b45-bc5f-a40a8fdcb4ad" />
+
 ### 1. Add Item
 * Enter Item Name Press Enter
 <img width="122" height="27" alt="image" src="https://github.com/user-attachments/assets/cabf1424-c037-4bcd-b9a0-a4437698b5da" />
@@ -59,8 +61,8 @@ This document is to show how to run and use a running application.
 <img width="361" height="157" alt="image" src="https://github.com/user-attachments/assets/a855c664-09a6-4ea5-aad7-20cff3718b9d" />
 
 * Returns back to Packing List Menu showing an updated item list
-<img width="679" height="212" alt="image" src="https://github.com/user-attachments/assets/c06e6299-d3fa-4c5c-aae8-748c445a721e" />
-
+<img width="275" height="153" alt="image" src="https://github.com/user-attachments/assets/f345bdc2-2b70-4aad-b8cc-795ebaf8b49b" />
+<img width="275" height="153" alt="image" src="https://github.com/user-attachments/assets/2b9318cf-60a7-4a99-a02b-d610cc51cb4b" />
 
 ### 5. Sort Items (*NEW FEATURE)
 * See Sort Menu
@@ -75,6 +77,8 @@ This document is to show how to run and use a running application.
 ***
 
 # Sort Menu 
+<img width="322" height="186" alt="image" src="https://github.com/user-attachments/assets/0ba0b93f-b02e-49fb-95d4-bc90af1e7957" />
+
 ### 1. Quantity (High to Low)
 * Select then Sorts list by highest number of items to least number of items
 * Returns back to Item Menu showing rearranged list
